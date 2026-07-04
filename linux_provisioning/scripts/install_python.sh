@@ -1,0 +1,9 @@
+#!/bin/bash
+
+echo "Installing python"
+
+apt install python3 python3-pip -y
+
+python3 --version
+
+pip3 --version
